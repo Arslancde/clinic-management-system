@@ -76,13 +76,6 @@ Here's everything you can do with Clinic Management System:
 - **Update appointment statuses**
 - **View patient symptoms**
 
-### 🛡️ As an Admin
-- **Comprehensive dashboard** with system statistics
-- **View all users** (patients and doctors)
-- **Monitor all appointments** across the system
-- **Track pending, confirmed, and completed appointments**
-- **System oversight and management**
-
 ### 💎 General Features
 - **Secure authentication** with JWT and bcrypt
 - **Role-based access control** for different user types
@@ -92,7 +85,7 @@ Here's everything you can do with Clinic Management System:
 - **Form validation** and error handling
 - **Loading states** for better user experience
 
----
+
 
 ## 🛠️ How I Built It
 
@@ -123,7 +116,7 @@ Here's everything you can do with Clinic Management System:
 ### Features I Built
 | Feature | How it works |
 |---------|-------------|
-| **Role-based dashboards** | Three separate interfaces for patients, doctors, and admins |
+| **Role-based dashboards** | Three separate interfaces for patients and doctors |
 | **Appointment booking** | Patients can book appointments with available doctors |
 | **Prescription management** | Doctors can add digital prescriptions with medicines |
 | **Status tracking** | Appointments have pending, confirmed, completed, cancelled statuses |

@@ -1,0 +1,183 @@
+/* Admin Dashboard Styles */
+.admin-wrapper {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.admin-header {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .admin-stats {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.admin-stat-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 1rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.admin-stat-card .stat-label {
+  color: #6b7280;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.admin-stat-card .stat-number {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-top: 0.25rem;
+}
+
+.admin-stat-card .stat-number.blue {
+  color: #3b82f6;
+}
+
+.admin-stat-card .stat-number.yellow {
+  color: #f59e0b;
+}
+
+.admin-stat-card .stat-number.green {
+  color: #10b981;
+}
+
+.admin-stat-card .stat-number.red {
+  color: #ef4444;
+}
+
+.admin-tabs {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.admin-tabs-header {
+  display: flex;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.admin-tab-btn {
+  padding: 0.75rem 1.5rem;
+  background: none;
+  border: none;
+  font-weight: 500;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.admin-tab-btn:hover {
+  color: #3b82f6;
+}
+
+.admin-tab-btn.active {
+  color: #3b82f6;
+  border-bottom-color: #3b82f6;
+}
+
+.admin-tab-content {
+  padding: 1.5rem;
+}
+
+.admin-table-wrapper {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  background: #f9fafb;
+  color: #374151;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.admin-table td {
+  padding: 0.75rem 1rem;
+  border-top: 1px solid #e5e7eb;
+  font-size: 0.875rem;
+}
+
+.admin-table tr:hover td {
+  background: rgba(59, 130, 246, 0.05);
+}
+
+.admin-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.admin-badge.patient {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.admin-badge.doctor {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.admin-badge.admin {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.admin-badge.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.admin-badge.confirmed {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.admin-badge.completed {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.admin-badge.cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
